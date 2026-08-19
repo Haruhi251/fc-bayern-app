@@ -28,7 +28,7 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   });
 
-  // ===== 🧭 导航页：强化拼贴风的视差效果 =====
+  // ===== 导航页 =====
   const selectDeco = document.querySelector(".select-decoration");
   const digitalFrame = document.querySelector(".select-digital-frame");
   const trafficLight = document.querySelector(".select-traffic");
@@ -51,7 +51,7 @@ document.addEventListener("DOMContentLoaded", () => {
     ripGraphic.style.transform = `translate(0px, 0px) rotate(5deg)`;
   });
 
-  // ===== 📺 历史页：电视机特效 =====
+  // ===== 电视机特效 =====
   const tvContainer = document.getElementById("tv-container");
   const tvTextDisplay = document.getElementById("tv-text-display");
   const storyBlocks = document.querySelectorAll("#story-data .story-block");
@@ -92,7 +92,7 @@ document.addEventListener("DOMContentLoaded", () => {
     typeWriterEffect(storyBlocks[currentStoryIndex]);
   });
   
-  // 加入Glitch故障动画
+  // 加入Glitch
   document.getElementById("next-btn").addEventListener("click", () => {
     const tvScreen = document.querySelector(".tv-screen-content");
     tvScreen.classList.add("tv-glitch");
@@ -102,7 +102,7 @@ document.addEventListener("DOMContentLoaded", () => {
     typeWriterEffect(storyBlocks[currentStoryIndex]);
   });
 
-  // ===== ⚖️ 荣誉页：巨型机械表盘 =====
+  // ===== 荣誉页 =====
   const honorsData = [
     { name: "Bundesliga", nameJa: "ブンデスリーガ", count: 34, angle: -50 },
     { name: "DFB-Pokal", nameJa: "DFBポカール", count: 20, angle: -25 },
@@ -151,7 +151,7 @@ document.addEventListener("DOMContentLoaded", () => {
     updateHonorCard();
   });
 
-  // ===== 🪟 球员页：精细拖拽处理 =====
+  // ===== 球员页 =====
   const slider = document.getElementById("players-slider");
   let isDown = false;
   let startX;
@@ -187,7 +187,7 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   });
 
-  // ===== 🏟️ 体育场页翻译 =====
+  // ===== 体育场页翻译 =====
   const stadiumTranslateBtn = document.getElementById("stadium-translate-btn");
   let stadiumIsJa = false;
   stadiumTranslateBtn.addEventListener("click", () => {
