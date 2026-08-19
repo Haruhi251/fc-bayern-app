@@ -8,10 +8,8 @@ const PORT = process.env.PORT || 3000;
 app.set('view engine', 'pug');
 app.set('views', path.join(__dirname, 'views'));
 
-// 将 public 文件夹设为静态资源目录（你的图片和 CSS 都在这）
 app.use(express.static(path.join(__dirname, 'public')));
 
-// 把球员数据全部存在后端！
 const playersData = [
   { name: "Manuel Neuer", pos: "GK", en: "Bayern's long-serving captain and one of the most influential goalkeepers of his generation, known for redefining the 'sweeper-keeper' role.", ja: "バイエルンの長年のキャプテンであり、「スイーパーキーパー」という役割を再定義した、世代を代表するゴールキーパーの一人。" },
   { name: "Sven Ulreich", pos: "GK", en: "A reliable backup goalkeeper with years of Bundesliga experience, ready to step in whenever called upon.", ja: "豊富なブンデスリーガ経験を持つ、頼れる控えゴールキーパー。求められればいつでも準備ができている。" },
@@ -48,5 +46,5 @@ app.get('/', (req, res) => {
 
 // 监听 3000 端口
 app.listen(PORT, () => {
-  console.log(`喵！服务器启动成功！请访问 http://localhost:${PORT}`);
+  console.log(`服务器启动成功！请访问 http://localhost:${PORT}`);
 });
