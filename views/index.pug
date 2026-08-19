@@ -93,12 +93,12 @@ html(lang="ja")
           button#prev-honor-btn.arrow-btn ◁
           button#next-honor-btn.arrow-btn ▷
 
-    //- 球员页 (后端 SSR 循环渲染！再也不用写几十行 HTML 了)
+    //- 球员页
     section#players-page.hidden.fullscreen-section.black-bg
       button.back-btn.label-btn.top-layer(data-target="select-page") BACK
       button#players-translate-btn.label-btn.top-layer.second-layer TRANSLATE
       .window-wrapper
-        img.grass-bg(src="/glass1.png" alt="Grass")
+        img.grass-bg(src="/glass1.PNG" alt="Grass")
         img.window-overlay(src="/window1.png" alt="Window")
         #players-slider.players-slider
           .players-track
@@ -140,10 +140,10 @@ html(lang="ja")
           button#stadium-translate-btn.label-btn TRANSLATE
         .stadium-images
           figure.stad-img.top-img
-            img(src="/105_-_DJI_0248-HDR.png" alt="Allianz Arena Exterior")
+            img(src="/105_-_DJI_0248-HDR.avif" alt="Allianz Arena Exterior")
             figcaption(data-en="Exterior" data-ja="外観") Exterior
           figure.stad-img.bottom-img
-            img(src="/innenraum_spieltag-4.png" alt="Allianz Arena Interior")
+            img(src="/innenraum_spieltag-4.avif" alt="Allianz Arena Interior")
             figcaption(data-en="Matchday Interior" data-ja="試合日の内部") Matchday Interior
 
     script(src="/script.js")
