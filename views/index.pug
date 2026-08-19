@@ -1,0 +1,149 @@
+doctype html
+html(lang="ja")
+  head
+    meta(charset="UTF-8")
+    meta(name="viewport" content="width=device-width, initial-scale=1.0")
+    title FC Bayern München - Raw Collage SSR
+    link(rel="stylesheet" href="/style.css")
+    link(rel="preconnect" href="https://fonts.googleapis.com")
+    link(rel="preconnect" href="https://fonts.gstatic.com" crossorigin)
+    link(href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Cinzel:wght@400..900&family=Klee+One&family=Megrim&display=swap" rel="stylesheet")
+  body
+    //- 首页
+    section#title-page.fullscreen-section
+      .bg-huge-text 1900
+      .deco-line.top-line
+      .title-content-box
+        h2.pre-title Stern des Südens
+        h1 FC Bayern München
+        .separator-diamond ♦
+        p.subtitle Mia san Mia - We are who we are.
+        button#enter-btn.label-btn.enter-glow ENTER THE CLUB
+      .deco-line.bottom-line
+
+    //- 导航页
+    section#select-page.hidden.fullscreen-section.select-layout
+      img.select-traffic(src="/04.png" alt="Traffic Light")
+      img.select-graphics-rip(src="/09.png" alt="Graphics Ripped Paper")
+      .select-content
+        h2.bg-text MÜNCHEN
+        .menu-container
+          h2 SELECT
+          .nav-list
+            button.nav-btn(data-target="history-page") 01. History
+            button.nav-btn(data-target="players-page") 02. Players
+            button.nav-btn(data-target="honors-page") 03. Honors
+            button.nav-btn(data-target="stadium-page") 04. Stadium
+        .image-frame
+          img.select-digital-frame(src="/31.png" alt="Frame")
+          img.select-decoration(src="/select-bg.png" alt="Decoration")
+
+    //- 历史页
+    section#history-page.hidden.fullscreen-section
+      button.back-btn.label-btn.top-layer(data-target="select-page") BACK
+      img.history-poem-bg(src="/articles-002.png" alt="Poem Overlay")
+      #tv-container.tv-wrapper
+        img#tv-image(src="/TV-bg.png" alt="Vintage TV")
+        .tv-screen-content
+          img.tv-film-overlay(src="/23.png" alt="Film 160")
+          .scanlines
+          .tv-header
+            h2 HISTORY
+            .tv-line
+          .tv-text-container
+            p#tv-text-display
+          .tv-controls
+            button.translate-btn.label-btn TRANSLATE
+            button#next-btn.label-btn NEXT ▽
+      
+      #story-data.hidden
+        .story-block(
+          data-en="In 1900, a group of footballers broke away from a Munich gymnastics club, unwilling to see their sport treated as a side activity. What began as a small act of defiance would, over the next century, grow into one of the most powerful institutions in world football. The club they founded took the name Bayern — Bavaria — a name that would come to represent not just a region, but an identity built on resilience and ambition." 
+          data-ja="1900年、一グループのサッカー選手たちが、自分たちのスポーツが片手間の活動として扱われることを良しとせず、ミュンヘンの体操クラブから独立した。この小さな反骨心から始まったクラブは、その後の一世紀を経て、世界サッカー界で最も強力な組織の一つへと成長する。彼らが創设したクラブは「バイエルン」——バイエルン地方——の名を冠し、それはやがて一地域を超え、粘り強さと野心によって築かれたアイデンティティそのものを象徴する名前となっていく。"
+        )
+        .story-block(
+          data-en="The club's path was not without hardship. During the Nazi era, Bayern's Jewish president Kurt Landauer was forced into exile, and the club's identity was tested through years of political upheaval and war. Yet it was in the decades that followed — through rebuilding, through struggle — that Bayern began to forge the winning mentality that would come to define it. By the 1970s, a golden generation led by Franz Beckenbauer and Gerd Müller transformed the club from a domestic name into a continental force, announcing Bayern's arrival on the European stage." 
+          data-ja="クラブの歩みは決して平坦ではなかった。ナチス時代、クラブのユダヤ人会長クルト・ランダウアーは亡命を余儀なくされ、クラブのアイデンティティは政治的混乱と戦争の長い年月の中で試された。しかし、その後の再建と苦闘の时代を経て、バイエルンはやがて自らを定義づけることになる「勝利への執念」を築き始める。1970年代には、フランツ・ベッケンバウアーとゲルト・ミュラーが率いた黄金世代がクラブを国内的な存在から大陸的な強豪へと変貌させ、バイエルンは欧州の舞台にその名を轟かせた。"
+        )
+        .story-block(
+          data-en="Today, Bayern Munich stands as a symbol of consistency in a sport defined by unpredictability. By blending homegrown talent with world-class signings, and by never straying far from the values instilled in its earliest days, the club has become synonymous with success — not as a matter of luck, but as a matter of culture. Mia san Mia: we are who we are." 
+          data-ja="現在、バイエルン・ミュンヘンは、予測不可能性によって特徴づけられるこのスポーツの中で「一貫性」の象徴として存在している。生え抜きの才能と世界的なスター選手の獲得を融合させ、創設当初から受け継がれてきた価値観から決して離れることなく、このクラブは「成功」そのものと同義になった——それは偶然ではなく、文化によるものである。Mia san Mia：我々は我々である。"
+        )
+        .story-block(
+          data-en="The rivalry known as 'Der Klassiker' against Borussia Dortmund has defined modern German football. Every clash between these down giants is a fierce battle for supremacy, capturing the hearts of millions across the globe." 
+          data-ja="ボルシア・ドルトムントとの『デア・クラシカー』と呼ばれるライバル関係は、現代ドイツサッカーを定義づけてきた。この2つの巨人の激突は、常に覇権を争う熾烈な戦いであり、世界中の何百万もの人々の心を魅了し続けている。"
+        )
+
+    //- 荣誉页
+    section#honors-page.hidden.fullscreen-section.black-bg
+      button.back-btn.label-btn.top-layer(data-target="select-page") BACK
+      button#honors-translate-btn.label-btn.top-layer.second-layer TRANSLATE
+      img.art-hand(src="/412.png" alt="Art Hand")
+      img.honor-gem(src="/GFXDATABASE_UNCUTGEMS-0013.png" alt="Red Gem")
+      .scale-container
+        h2.honors-title HONORS
+        p.update-note(data-en="As of August 17, 2026" data-ja="2026年8月17日現在") As of August 17, 2026
+        .huge-scale
+          .scale-ticks
+          #scale-needle.scale-needle
+          .scale-data
+            h3#honor-count 34
+            span#honor-name Bundesliga
+        .scale-controls
+          button#prev-honor-btn.arrow-btn ◁
+          button#next-honor-btn.arrow-btn ▷
+
+    //- 球员页 (后端 SSR 循环渲染！再也不用写几十行 HTML 了)
+    section#players-page.hidden.fullscreen-section.black-bg
+      button.back-btn.label-btn.top-layer(data-target="select-page") BACK
+      button#players-translate-btn.label-btn.top-layer.second-layer TRANSLATE
+      .window-wrapper
+        img.grass-bg(src="/glass1.png" alt="Grass")
+        img.window-overlay(src="/window1.png" alt="Window")
+        #players-slider.players-slider
+          .players-track
+            each p in players
+              .players-card.raw-collage
+                img.collage-layer.layer-kraft(src="/05.png" alt="Kraft")
+                img.collage-layer.layer-cloud(src="/(10).png" alt="Cloud")
+                img.collage-layer.layer-film(src="/P03.png" alt="Film Frame")
+                img.collage-layer.layer-wire(src="/12.png" alt="Wire")
+                .card-content
+                  .player-header
+                    .name-badge
+                      h3= p.name
+                  span.position= p.pos
+                  .bio-wrapper
+                    img.layer-grid(src="/03.png" alt="Grid Background")
+                    .player-bio
+                      p.detail-text(data-en=p.en data-ja=p.ja)= p.en
+
+    //- 体育场页
+    section#stadium-page.hidden.fullscreen-section.stadium-page
+      button.back-btn.label-btn.top-layer(data-target="select-page") BACK
+      .stadium-panel-strip(aria-hidden="true")
+      .stadium-layout
+        .stadium-text-box
+          span.stadium-eyebrow(data-en="STADIUM DOSSIER · EST. 2005" data-ja="スタジアム・ドシエ ｜ 2005年開場") STADIUM DOSSIER · EST. 2005
+          h2 Allianz Arena
+          p(data-en="The Allianz Arena has been Bayern Munich's home since 2005. Instantly recognizable by its glowing exterior of diamond-shaped panels, the stadium transforms into a sea of red on matchday, reflecting the identity of the club that plays inside it." data-ja="アリアンツ・アレナは2005年からバイエルン・ミュンヘンのホームスタジアムとなっている。菱形パネルで覆われた発光する外観が特徴的で、試合当日には赤色に染まり、そこでプレーするクラブのアイデンティティを映し出す。") The Allianz Arena has been Bayern Munich's home since 2005. Instantly recognizable by its glowing exterior of diamond-shaped panels, the stadium transforms into a sea of red on matchday, reflecting the identity of the club that plays inside it.
+          .stadium-facts
+            .fact-tile
+              span.fact-num 2005
+              h3(data-en="Opened" data-ja="開場") Opened
+            .fact-tile
+              span.fact-num 75,000
+              h3(data-en="Capacity" data-ja="収容人数") Capacity
+            .fact-tile
+              span.fact-num 2,874
+              h3(data-en="Facade Panels" data-ja="外壁パネル数") Facade Panels
+          button#stadium-translate-btn.label-btn TRANSLATE
+        .stadium-images
+          figure.stad-img.top-img
+            img(src="/105_-_DJI_0248-HDR.png" alt="Allianz Arena Exterior")
+            figcaption(data-en="Exterior" data-ja="外観") Exterior
+          figure.stad-img.bottom-img
+            img(src="/innenraum_spieltag-4.png" alt="Allianz Arena Interior")
+            figcaption(data-en="Matchday Interior" data-ja="試合日の内部") Matchday Interior
+
+    script(src="/script.js")
